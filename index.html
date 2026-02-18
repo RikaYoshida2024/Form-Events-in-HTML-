@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Form Events</title>
+    <script>
+      function show(text) {
+        document.getElementById("output").innerText = text;
+      }
+      function submitForm(e) {
+        e.preventDefault();
+        show("Form Submitted.");
+      }
+    </script>
+  </head>
+  <body>
+    <form onsubmit="submitForm(event)" onreset="show('Form Reset')">
+      <input type="text" required />
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+    <p id="output"></p>
+  </body>
+</html>
